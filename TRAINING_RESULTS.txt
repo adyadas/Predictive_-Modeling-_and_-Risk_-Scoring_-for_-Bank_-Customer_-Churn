@@ -1,0 +1,17 @@
+TRAINING AND VALIDATION SUMMARY
+
+Training status: completed successfully from the included data/European_Bank.csv using train_model.py.
+Selected estimator: Gradient Boosting
+Train/test split: stratified 80/20, random_state=42
+Test rows: 2,000
+Decision threshold used for selected-model metrics: 0.35
+ROC-AUC: 0.8673665962
+Accuracy: 0.8565 (85.65%)
+Precision: 0.6621621622 (66.22%)
+Recall: 0.6019656020 (60.20%)
+F1: 0.6306306306 (63.06%)
+Confusion matrix (actual rows, predicted columns): [[1468, 125], [162, 245]]
+
+The model comparison CSV evaluates all four candidates at threshold 0.50; selected_model_metrics.json reports the selected Gradient Boosting model at threshold 0.35. Do not compare their threshold-dependent metrics as if they use the same threshold.
+
+These are results on a held-out split from the supplied dataset, not a guarantee of real-world performance. A churn probability is not causal proof or a decision by itself. Validate data provenance, fairness, privacy, calibration, threshold choice, and human oversight before real-world use.

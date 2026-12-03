@@ -1,0 +1,18 @@
+START HERE — BANK CUSTOMER CHURN PROJECT
+
+The trained model is already included in models/best_model.pkl.
+You do NOT need to run train_model.py to open the dashboard.
+
+Windows:
+1) Open this folder in VS Code.
+2) Open Terminal and run:
+   python -m venv .venv
+   .venv\Scripts\activate
+   pip install -r requirements.txt
+   streamlit run app.py
+3) Open the local URL shown in the terminal (usually http://localhost:8501).
+
+To retrain the model on the included dataset, run:
+   python train_model.py
+
+See README.md for details, results, limitations, and deployment guidance.
